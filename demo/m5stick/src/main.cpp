@@ -34,13 +34,14 @@ const float LITRES_PER_MM    = 21200;  // 2.12 ha farm
 const float SIM_RAIN_MM_DAY = 40;      // rain while the simulated rain sensor is wet
 const float NOISE_MM        = 10;      // sensor noise, one standard deviation (Table H7b test value)
 const float MAX_OPEN_DAYS   = 6;       // simulated days before the max-open alert
-const float DEG_FULL_SCALE  = 30;      // tilt that reaches the top or bottom of the gauge
+const float DEG_FULL_SCALE  = 20;      // tilt that reaches the top or bottom of the gauge
 const float RAIN_SOUND_X    = 4;       // rain = this many times louder than the quiet background
 const unsigned long RAIN_ON_MS  = 700;     // loud for this long switches rain on
 const unsigned long RAIN_OFF_MS = 4000;    // quiet for this long switches it off
 const unsigned long HOUR_MS     = 500;     // one simulated hour
 const unsigned long LOG_MS      = 5000;
 const unsigned long FORECAST_MS = 600000;
+const unsigned long FORECAST_RETRY_MS = 30000;   // until the first forecast has loaded
 const unsigned long TS_MS       = 20000;   // ThingSpeak free plan: at least 15 s apart
 
 // ---- Field inputs ----
@@ -173,7 +174,7 @@ void readField() {
   soil = level >= 0 ? 100 : 100 + level / 10;                // saturated when ponded, 70 % at the tube bottom
 }
 
-// AWD rule with the 48 h projection (Table H2), same codes as the Wokwi node:
+// AWD rule with the 48 h projection (Table H2). Decision codes:
 // 0 no action, 1 irrigate, 2 skip (rain), 3 max-open alert, 4 bund limit
 void decide() {
   float trigger = keepFlooded ? TRIGGER_FLOOD_MM : TRIGGER_AWD_MM;
@@ -302,7 +303,7 @@ void loop() {
                   autoMode ? "auto" : "tilt", level, soil, raining ? 1 : 0, gateOpen ? 1 : 0, projected, decision);
     Serial.printf("[sensors] tilt %.1f deg, sound %.0f (quiet %.0f)\n", tiltDeg - tiltZero, soundRms, soundQuiet);
   }
-  if (now - lastForecast >= FORECAST_MS) { lastForecast = now; fetchForecast(); }
+  if (now - lastForecast >= (forecastOk ? FORECAST_MS : FORECAST_RETRY_MS)) { fetchForecast(); lastForecast = millis(); }
   if (now - lastUpload >= TS_MS)         { lastUpload = now; uploadThingSpeak(); }
   delay(5);
 }

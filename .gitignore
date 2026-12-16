@@ -1,6 +1,5 @@
 # Secret keys
 demo/m5stick/include/secrets.h
-demo/wokwi/sketch.ino
 
 # Build files
 node_modules/
