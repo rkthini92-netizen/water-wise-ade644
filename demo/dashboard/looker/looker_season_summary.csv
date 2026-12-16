@@ -1,0 +1,13 @@
+season,regime,irrigation_mm,irrigation_m3_per_ha,litres_per_2_12ha_farm,days_irrigated,stress_days,bund_overflow_mm,saving_vs_continuous_flooding_pct
+Main season (Aug-Dec),Fixed design schedule,1280.45,12804.48,27145498,99.00,0.00,1557.56,
+Main season (Aug-Dec),Continuous flooding,304.50,3045.02,6455452,16.70,0.00,583.34,
+Main season (Aug-Dec),Water Wise (48 h forecast),220.15,2201.47,4667121,9.80,0.00,500.71,27.70
+Main season (Aug-Dec),Water Wise (same-day rain),231.38,2313.79,4905239,10.30,0.00,511.94,24.01
+Main season (Aug-Dec),Water Wise (noisy forecast),227.45,2274.48,4821898,10.12,0.00,508.01,25.31
+Main season (Aug-Dec),Water Wise (sensor only),233.63,2336.26,4952863,10.40,0.00,514.19,23.28
+Off-season (Feb-Jun),Fixed design schedule,1280.45,12804.48,27145498,99.00,0.00,866.04,
+Off-season (Feb-Jun),Continuous flooding,636.50,6364.96,13493718,52.10,0.00,222.76,
+Off-season (Feb-Jun),Water Wise (48 h forecast),532.40,5323.97,11286812,23.70,0.00,129.68,16.36
+Off-season (Feb-Jun),Water Wise (same-day rain),539.14,5391.36,11429683,24.00,0.00,134.18,15.30
+Off-season (Feb-Jun),Water Wise (noisy forecast),538.01,5380.13,11405871,23.95,0.17,133.61,15.47
+Off-season (Feb-Jun),Water Wise (sensor only),545.88,5458.75,11572554,24.30,0.00,140.91,14.24

@@ -1,0 +1,4 @@
+item,era5_mm,station_mm,era5_minus_station_pct
+Annual rainfall 2016 (station minimum year),1987.9,1904.4,4.4
+Annual rainfall 2017 (station maximum year),3864.7,2763.2,39.9
+Mean annual rainfall (ERA5 2015-2023 vs station 2014-2023),2722.5,2261.7,20.4

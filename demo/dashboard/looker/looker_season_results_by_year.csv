@@ -1,0 +1,121 @@
+year,season,regime,irrigation_mm,irrigation_m3_per_ha,litres_per_2_12ha_farm,days_irrigated,stress_days,bund_overflow_mm,season_rain_mm,crop_water_use_mm,saving_vs_continuous_flooding_pct
+2015,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1098.15,909.80,506.09,
+2015,Main season (Aug-Dec),Continuous flooding,248.1,2481,5259084,16.00,0.00,83.01,909.80,506.09,
+2015,Main season (Aug-Dec),Water Wise (48 h forecast),157.2,1572,3333700,7.00,0.00,9.46,909.80,506.09,36.6
+2015,Main season (Aug-Dec),Water Wise (same-day rain),157.2,1572,3333700,7.00,0.00,9.46,909.80,506.09,36.6
+2015,Main season (Aug-Dec),Water Wise (noisy forecast),157.2,1572,3333700,7.00,0.00,9.46,909.80,506.09,36.6
+2015,Main season (Aug-Dec),Water Wise (sensor only),157.2,1572,3333700,7.00,0.00,9.46,909.80,506.09,36.6
+2016,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1228.80,1034.60,483.70,
+2016,Main season (Aug-Dec),Continuous flooding,352.8,3528,7479572,25.00,0.00,301.16,1034.60,483.70,
+2016,Main season (Aug-Dec),Water Wise (48 h forecast),247.1,2471,5238520,11.00,0.00,195.45,1034.60,483.70,30.0
+2016,Main season (Aug-Dec),Water Wise (same-day rain),269.6,2696,5714884,12.00,0.00,217.92,1034.60,483.70,23.6
+2016,Main season (Aug-Dec),Water Wise (noisy forecast),259.5,2595,5500552,11.55,0.00,207.81,1034.60,483.70,26.5
+2016,Main season (Aug-Dec),Water Wise (sensor only),269.6,2696,5714884,12.00,0.00,217.92,1034.60,483.70,23.6
+2017,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,2083.47,1860.10,453.08,
+2017,Main season (Aug-Dec),Continuous flooding,240.2,2402,5092876,13.00,0.00,1043.26,1860.10,453.08,
+2017,Main season (Aug-Dec),Water Wise (48 h forecast),157.2,1572,3333700,7.00,0.00,960.27,1860.10,453.08,34.5
+2017,Main season (Aug-Dec),Water Wise (same-day rain),157.2,1572,3333700,7.00,0.00,960.27,1860.10,453.08,34.5
+2017,Main season (Aug-Dec),Water Wise (noisy forecast),157.2,1572,3333700,7.00,0.00,960.27,1860.10,453.08,34.5
+2017,Main season (Aug-Dec),Water Wise (sensor only),157.2,1572,3333700,7.00,0.00,960.27,1860.10,453.08,34.5
+2018,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1462.23,1229.80,486.52,
+2018,Main season (Aug-Dec),Continuous flooding,341.5,3415,7239164,20.00,0.00,523.25,1229.80,486.52,
+2018,Main season (Aug-Dec),Water Wise (48 h forecast),247.1,2471,5238520,11.00,0.00,428.88,1229.80,486.52,27.6
+2018,Main season (Aug-Dec),Water Wise (same-day rain),269.6,2696,5714884,12.00,0.00,451.35,1229.80,486.52,21.1
+2018,Main season (Aug-Dec),Water Wise (noisy forecast),260.6,2606,5524296,11.60,0.00,442.36,1229.80,486.52,23.7
+2018,Main season (Aug-Dec),Water Wise (sensor only),269.6,2696,5714884,12.00,0.00,451.35,1229.80,486.52,21.1
+2019,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1230.77,1024.10,504.55,
+2019,Main season (Aug-Dec),Continuous flooding,345.9,3460,7334140,17.00,0.00,296.28,1024.10,504.55,
+2019,Main season (Aug-Dec),Water Wise (48 h forecast),247.1,2471,5238520,11.00,0.00,197.43,1024.10,504.55,28.6
+2019,Main season (Aug-Dec),Water Wise (same-day rain),269.6,2696,5714884,12.00,0.00,219.89,1024.10,504.55,22.1
+2019,Main season (Aug-Dec),Water Wise (noisy forecast),267.3,2673,5667184,11.90,0.00,217.65,1024.10,504.55,22.7
+2019,Main season (Aug-Dec),Water Wise (sensor only),269.6,2696,5714884,12.00,0.00,219.89,1024.10,504.55,22.1
+2020,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1475.24,1249.90,457.23,
+2020,Main season (Aug-Dec),Continuous flooding,362.9,3629,7692844,19.00,0.00,557.67,1249.90,457.23,
+2020,Main season (Aug-Dec),Water Wise (48 h forecast),269.6,2696,5714884,12.00,0.00,464.36,1249.90,457.23,25.7
+2020,Main season (Aug-Dec),Water Wise (same-day rain),292.0,2920,6191036,13.00,0.00,486.83,1249.90,457.23,19.5
+2020,Main season (Aug-Dec),Water Wise (noisy forecast),276.3,2763,5857772,12.30,0.00,471.10,1249.90,457.23,23.9
+2020,Main season (Aug-Dec),Water Wise (sensor only),292.0,2920,6191036,13.00,0.00,486.83,1249.90,457.23,19.5
+2021,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1553.78,1338.90,482.11,
+2021,Main season (Aug-Dec),Continuous flooding,263.5,2635,5585352,13.00,0.00,536.80,1338.90,482.11,
+2021,Main season (Aug-Dec),Water Wise (48 h forecast),224.6,2246,4762368,10.00,0.00,497.97,1338.90,482.11,14.7
+2021,Main season (Aug-Dec),Water Wise (same-day rain),224.6,2246,4762368,10.00,0.00,497.97,1338.90,482.11,14.7
+2021,Main season (Aug-Dec),Water Wise (noisy forecast),224.6,2246,4762368,10.00,0.00,497.97,1338.90,482.11,14.7
+2021,Main season (Aug-Dec),Water Wise (sensor only),224.6,2246,4762368,10.00,0.00,497.97,1338.90,482.11,14.7
+2022,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1448.11,1249.00,477.33,
+2022,Main season (Aug-Dec),Continuous flooding,370.4,3704,7852056,20.00,0.00,538.04,1249.00,477.33,
+2022,Main season (Aug-Dec),Water Wise (48 h forecast),292.0,2920,6191036,13.00,0.00,459.70,1249.00,477.33,21.2
+2022,Main season (Aug-Dec),Water Wise (same-day rain),292.0,2920,6191036,13.00,0.00,459.70,1249.00,477.33,21.2
+2022,Main season (Aug-Dec),Water Wise (noisy forecast),292.0,2920,6191036,13.00,0.00,459.70,1249.00,477.33,21.2
+2022,Main season (Aug-Dec),Water Wise (sensor only),292.0,2920,6191036,13.00,0.00,459.70,1249.00,477.33,21.2
+2023,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1935.92,1725.10,465.63,
+2023,Main season (Aug-Dec),Continuous flooding,273.6,2736,5800956,13.00,0.00,929.10,1725.10,465.63,
+2023,Main season (Aug-Dec),Water Wise (48 h forecast),179.7,1797,3809852,8.00,0.00,835.18,1725.10,465.63,34.3
+2023,Main season (Aug-Dec),Water Wise (same-day rain),202.2,2022,4286216,9.00,0.00,857.64,1725.10,465.63,26.1
+2023,Main season (Aug-Dec),Water Wise (noisy forecast),196.6,1966,4167072,8.75,0.00,852.03,1725.10,465.63,28.2
+2023,Main season (Aug-Dec),Water Wise (sensor only),202.2,2022,4286216,9.00,0.00,857.64,1725.10,465.63,26.1
+2024,Main season (Aug-Dec),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,2059.09,1852.10,469.46,
+2024,Main season (Aug-Dec),Continuous flooding,246.1,2461,5218168,11.00,0.00,1024.78,1852.10,469.46,
+2024,Main season (Aug-Dec),Water Wise (48 h forecast),179.7,1797,3809852,8.00,0.00,958.35,1852.10,469.46,27.0
+2024,Main season (Aug-Dec),Water Wise (same-day rain),179.7,1797,3809852,8.00,0.00,958.35,1852.10,469.46,27.0
+2024,Main season (Aug-Dec),Water Wise (noisy forecast),183.1,1831,3881296,8.15,0.00,961.72,1852.10,469.46,25.6
+2024,Main season (Aug-Dec),Water Wise (sensor only),202.2,2022,4286216,9.00,0.00,980.82,1852.10,469.46,17.9
+2015,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,601.89,592.20,672.71,
+2015,Off-season (Feb-Jun),Continuous flooding,682.7,6827,14473452,56.00,0.00,10.88,592.20,672.71,
+2015,Off-season (Feb-Jun),Water Wise (48 h forecast),561.6,5616,11905920,25.00,0.00,0.00,592.20,672.71,17.7
+2015,Off-season (Feb-Jun),Water Wise (same-day rain),584.1,5841,12382072,26.00,0.00,0.00,592.20,672.71,14.4
+2015,Off-season (Feb-Jun),Water Wise (noisy forecast),578.5,5784,12263140,25.75,0.05,0.00,592.20,672.71,15.3
+2015,Off-season (Feb-Jun),Water Wise (sensor only),584.1,5841,12382072,26.00,0.00,0.00,592.20,672.71,14.4
+2016,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,391.85,431.40,732.55,
+2016,Off-season (Feb-Jun),Continuous flooding,983.0,9830,20840024,95.00,0.00,94.42,431.40,732.55,
+2016,Off-season (Feb-Jun),Water Wise (48 h forecast),898.6,8986,19049472,40.00,0.00,9.97,431.40,732.55,8.6
+2016,Off-season (Feb-Jun),Water Wise (same-day rain),898.6,8986,19049472,40.00,0.00,9.97,431.40,732.55,8.6
+2016,Off-season (Feb-Jun),Water Wise (noisy forecast),898.6,8986,19049472,40.00,0.75,9.97,431.40,732.55,8.6
+2016,Off-season (Feb-Jun),Water Wise (sensor only),898.6,8986,19049472,40.00,0.00,9.97,431.40,732.55,8.6
+2017,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1323.00,1226.00,590.90,
+2017,Off-season (Feb-Jun),Continuous flooding,539.5,5396,11438460,36.00,0.00,582.11,1226.00,590.90,
+2017,Off-season (Feb-Jun),Water Wise (48 h forecast),426.8,4268,9048584,19.00,0.00,469.37,1226.00,590.90,20.9
+2017,Off-season (Feb-Jun),Water Wise (same-day rain),426.8,4268,9048584,19.00,0.00,469.37,1226.00,590.90,20.9
+2017,Off-season (Feb-Jun),Water Wise (noisy forecast),430.2,4302,9120028,19.15,0.20,472.74,1226.00,590.90,20.3
+2017,Off-season (Feb-Jun),Water Wise (sensor only),449.3,4493,9524736,20.00,0.00,491.84,1226.00,590.90,16.7
+2018,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1003.28,908.30,622.50,
+2018,Off-season (Feb-Jun),Continuous flooding,623.4,6234,13215656,53.00,0.00,346.21,908.30,622.50,
+2018,Off-season (Feb-Jun),Water Wise (48 h forecast),516.7,5167,10953404,23.00,0.00,239.51,908.30,622.50,17.1
+2018,Off-season (Feb-Jun),Water Wise (same-day rain),516.7,5167,10953404,23.00,0.00,239.51,908.30,622.50,17.1
+2018,Off-season (Feb-Jun),Water Wise (noisy forecast),516.7,5167,10953404,23.00,0.05,239.51,908.30,622.50,17.1
+2018,Off-season (Feb-Jun),Water Wise (sensor only),516.7,5167,10953404,23.00,0.00,239.51,908.30,622.50,17.1
+2019,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,790.93,748.80,634.31,
+2019,Off-season (Feb-Jun),Continuous flooding,659.2,6592,13975252,61.00,0.00,169.69,748.80,634.31,
+2019,Off-season (Feb-Jun),Water Wise (48 h forecast),561.6,5616,11905920,25.00,0.00,72.09,748.80,634.31,14.8
+2019,Off-season (Feb-Jun),Water Wise (same-day rain),584.1,5841,12382072,26.00,0.00,94.55,748.80,634.31,11.4
+2019,Off-season (Feb-Jun),Water Wise (noisy forecast),576.2,5762,12215440,25.65,0.10,86.69,748.80,634.31,12.6
+2019,Off-season (Feb-Jun),Water Wise (sensor only),584.1,5841,12382072,26.00,0.00,94.55,748.80,634.31,11.4
+2020,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,866.85,847.90,660.26,
+2020,Off-season (Feb-Jun),Continuous flooding,673.7,6737,14283288,55.00,0.00,260.14,847.90,660.26,
+2020,Off-season (Feb-Jun),Water Wise (48 h forecast),561.6,5616,11905920,25.00,0.00,148.00,847.90,660.26,16.6
+2020,Off-season (Feb-Jun),Water Wise (same-day rain),561.6,5616,11905920,25.00,0.00,148.00,847.90,660.26,16.6
+2020,Off-season (Feb-Jun),Water Wise (noisy forecast),571.7,5717,12120252,25.45,0.40,158.11,847.90,660.26,15.1
+2020,Off-season (Feb-Jun),Water Wise (sensor only),584.1,5841,12382072,26.00,0.00,170.47,847.90,660.26,13.3
+2021,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,777.54,752.40,657.55,
+2021,Off-season (Feb-Jun),Continuous flooding,700.2,7002,14845088,52.00,0.00,197.33,752.40,657.55,
+2021,Off-season (Feb-Jun),Water Wise (48 h forecast),584.1,5841,12382072,26.00,0.00,81.16,752.40,657.55,16.6
+2021,Off-season (Feb-Jun),Water Wise (same-day rain),606.5,6065,12858436,27.00,0.00,103.62,752.40,657.55,13.4
+2021,Off-season (Feb-Jun),Water Wise (noisy forecast),591.9,5919,12548916,26.35,0.00,89.02,752.40,657.55,15.5
+2021,Off-season (Feb-Jun),Water Wise (sensor only),606.5,6065,12858436,27.00,0.00,103.62,752.40,657.55,13.4
+2022,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,1098.74,996.30,587.27,
+2022,Off-season (Feb-Jun),Continuous flooding,314.5,3145,6667400,14.00,0.00,132.78,996.30,587.27,
+2022,Off-season (Feb-Jun),Water Wise (48 h forecast),247.1,2471,5238520,11.00,0.00,65.39,996.30,587.27,21.4
+2022,Off-season (Feb-Jun),Water Wise (same-day rain),247.1,2471,5238520,11.00,0.00,65.39,996.30,587.27,21.4
+2022,Off-season (Feb-Jun),Water Wise (noisy forecast),247.1,2471,5238520,11.00,0.00,65.39,996.30,587.27,21.4
+2022,Off-season (Feb-Jun),Water Wise (sensor only),247.1,2471,5238520,11.00,0.00,65.39,996.30,587.27,21.4
+2023,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,840.77,806.70,656.31,
+2023,Off-season (Feb-Jun),Continuous flooding,563.9,5639,11954892,51.00,0.00,124.24,806.70,656.31,
+2023,Off-season (Feb-Jun),Water Wise (48 h forecast),449.3,4493,9524736,20.00,0.00,9.60,806.70,656.31,20.3
+2023,Off-season (Feb-Jun),Water Wise (same-day rain),449.3,4493,9524736,20.00,0.00,9.60,806.70,656.31,20.3
+2023,Off-season (Feb-Jun),Water Wise (noisy forecast),452.6,4526,9596180,20.15,0.15,12.97,806.70,656.31,19.7
+2023,Off-season (Feb-Jun),Water Wise (sensor only),471.7,4717,10000888,21.00,0.00,32.07,806.70,656.31,16.3
+2024,Off-season (Feb-Jun),Fixed design schedule,1280.5,12804,27145540,99.00,0.00,965.51,932.90,665.82,
+2024,Off-season (Feb-Jun),Continuous flooding,624.7,6247,13243640,48.00,0.00,309.77,932.90,665.82,
+2024,Off-season (Feb-Jun),Water Wise (48 h forecast),516.7,5167,10953404,23.00,0.00,201.74,932.90,665.82,17.3
+2024,Off-season (Feb-Jun),Water Wise (same-day rain),516.7,5167,10953404,23.00,0.00,201.74,932.90,665.82,17.3
+2024,Off-season (Feb-Jun),Water Wise (noisy forecast),516.7,5167,10953404,23.00,0.05,201.74,932.90,665.82,17.3
+2024,Off-season (Feb-Jun),Water Wise (sensor only),516.7,5167,10953404,23.00,0.00,201.74,932.90,665.82,17.3

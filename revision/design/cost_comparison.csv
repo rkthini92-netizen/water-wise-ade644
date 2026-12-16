@@ -1,0 +1,17 @@
+case,bound,farms,capex_per_farm,running_per_farm_year,capex_per_ha,running_per_ha_year,five_year_per_ha,season_fee_running,season_fee_full
+"(a1) Single farm, own 4G kit",low,1,411.92,149.62,194.3,70.57,547.17,74.81,116.0
+"(a1) Single farm, own 4G kit",high,1,780.44,402.96,368.13,190.08,1318.51,201.48,279.52
+"(a2) Single farm, own gateway",low,1,2121.55,149.62,1000.73,70.57,1353.6,74.81,286.96
+"(a2) Single farm, own gateway",high,1,2943.64,402.96,1388.51,190.08,2338.89,201.48,495.84
+"(b) Cooperative, 10 farms",low,10,546.55,111.41,257.81,52.55,520.57,55.71,110.36
+"(b) Cooperative, 10 farms",high,10,964.54,188.83,454.97,89.07,900.34,94.42,190.87
+"(b) Cooperative, 50 farms",low,50,406.55,70.09,191.77,33.06,357.08,35.05,75.7
+"(b) Cooperative, 50 farms",high,50,788.62,102.44,371.99,48.32,613.58,51.22,130.08
+"(b) Cooperative, 200 farms",low,200,380.3,62.35,179.39,29.41,326.43,31.17,69.2
+"(b) Cooperative, 200 farms",high,200,755.64,86.24,356.43,40.68,559.82,43.12,118.68
+"(b) Cooperative, 50 farms, 1 node per 3 farms",low,50,161.33,51.65,76.1,24.36,197.91,25.82,41.96
+"(b) Cooperative, 50 farms, 1 node per 3 farms",high,50,297.16,74.08,140.17,34.94,314.89,37.04,66.76
+"(b) Cooperative, 50 farms, 1 node per 5 farms",low,50,109.31,47.73,51.56,22.52,164.14,23.87,34.8
+"(b) Cooperative, 50 farms, 1 node per 5 farms",high,50,192.91,68.07,90.99,32.11,251.53,34.03,53.32
+"(c) Estate, 200 plots (424 ha)",low,1,76059.51,6106.47,179.39,14.4,251.4,3053.23,10659.18
+"(c) Estate, 200 plots (424 ha)",high,1,151127.94,9672.0,356.43,22.81,470.49,4836.0,19948.79

@@ -1,0 +1,10 @@
+item,qty,unit_low,unit_high,total_low,total_high
+Full field nodes with inlet gate (Water Wise plots),10.0,371.55,744.64,3715.48,7446.45
+"Monitor-only nodes, no gate (farmer-practice plots)",10.0,241.12,381.0,2411.2,3810.0
+"Inlet-weir level sensors (JSN-SR04T), all plots",20.0,19.9,32.9,398.0,658.0
+"Weir plates, all plots",20.0,15.0,22.0,300.0,440.0
+"Labour, 1 worker-day per plot at the minimum wage",20.0,65.38,65.38,1307.6,1307.6
+Cooperative gateway,1.0,1750.0,2199.0,1750.0,2199.0
+"Gateway SIM, 6 months",1.0,60.83,180.0,60.83,180.0
+"SMS to 10 farmers, one season",10.0,15.75,18.75,157.5,187.5
+TOTAL,,,,10100.61,16228.55

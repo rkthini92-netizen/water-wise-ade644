@@ -1,0 +1,7 @@
+sim_plan,sim_RM_per_year,case,five_year_per_ha_low,five_year_per_ha_high,ratio_to_estate_min,ratio_to_estate_max
+phone plan,360.0,"(a1) Single farm, own 4G kit",1109.28,1318.51,2.8,4.36
+phone plan,360.0,"(a2) Single farm, own gateway",1915.71,2338.89,4.97,7.54
+phone plan,360.0,"(b) Cooperative, 50 farms",368.33,613.58,1.3,1.45
+data-only,121.67,"(a1) Single farm, own 4G kit",547.17,756.4,1.62,2.18
+data-only,121.67,"(a2) Single farm, own gateway",1353.6,1776.78,3.8,5.38
+data-only,121.67,"(b) Cooperative, 50 farms",357.08,602.34,1.29,1.42

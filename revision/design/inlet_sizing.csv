@@ -1,0 +1,10 @@
+opening,head_m,flow_L_s,mm_per_day_on_2_12_ha,meets_need
+2-inch pipe (50 mm bore),0.1,1.68,6.84,False
+2-inch pipe (50 mm bore),0.15,2.05,8.37,False
+2-inch pipe (50 mm bore),0.2,2.37,9.67,False
+3-inch pipe (75 mm bore),0.1,3.77,15.38,False
+3-inch pipe (75 mm bore),0.15,4.62,18.84,False
+3-inch pipe (75 mm bore),0.2,5.34,21.76,False
+4-inch pipe (100 mm bore),0.1,6.71,27.35,True
+4-inch pipe (100 mm bore),0.15,8.22,33.5,True
+4-inch pipe (100 mm bore),0.2,9.49,38.68,True

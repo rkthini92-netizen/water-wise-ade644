@@ -1,0 +1,10 @@
+rain_window,sm_threshold,main_pct,off_pct
+today + 2 days (as used),0.45,89.0,58.0
+today + 2 days (as used),0.47,83.3,55.6
+today + 2 days (as used),0.49,75.2,53.2
+today + 1 day (48 h),0.45,87.8,55.5
+today + 1 day (48 h),0.47,81.3,53.2
+today + 1 day (48 h),0.49,72.0,50.6
+same day only,0.45,85.5,51.0
+same day only,0.47,77.3,47.8
+same day only,0.49,67.4,43.9

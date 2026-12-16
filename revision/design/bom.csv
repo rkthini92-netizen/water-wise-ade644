@@ -1,0 +1,22 @@
+item,function,low_RM,high_RM,source,note
+ESP32 development board,Node controller,12.5,19.9,https://www.lazada.com.my/catalog/?q=esp32+devkit+v1,"Malaysia-shipped listings (Penang RM12.50, Selangor RM19.90)"
+RFM95W LoRa radio module,LoRaWAN link to the cooperative gateway,29.79,48.7,https://www.lazada.com.my/catalog/?q=rfm95w,China-shipped listings; element14 Malaysia lists RFM95W-915S2 at RM95.25
+"LoRa antenna, 915 MHz band, SMA",Antenna for the radio,9.82,21.94,https://www.lazada.com.my/catalog/?q=915mhz+lora+antenna+sma,China-shipped listings
+JSN-SR04T waterproof ultrasonic sensor,Water level in the AWD tube,19.9,32.9,https://www.lazada.com.my/catalog/?q=jsn-sr04t,"Malaysia-shipped listings (Penang RM19.90, Terengganu RM32.90)"
+Capacitive soil moisture sensor v1.2,Soil moisture when the field is drained,4.0,7.12,https://www.lazada.com.my/catalog/?q=capacitive+soil+moisture+sensor+v1.2,Malaysia-shipped listings
+"12 V linear actuator, 300 mm stroke, 750 N",Lifts and lowers the inlet slide gate,83.4,218.12,https://www.lazada.com.my/catalog/?q=12v+linear+actuator+300mm,China RM83.40; Selangor RM218.12
+"Slide-gate plate, 3 mm aluminium or mild steel",Closes the 4-inch inlet,15.0,22.0,https://www.lazada.com.my/catalog/?q=aluminium+plate+3mm+300x300,Selangor: aluminium 200x250x3 mm RM15; mild steel 1 ft x 1 ft x 3 mm RM22
+"4-inch uPVC inlet pipe, 2 m",Inlet through the bund,29.53,112.2,https://www.lazada.com.my/catalog/?q=pvc+pipe+4+inch+110mm,RM4.50-17.10 per foot; 2 m length is an ASSUMPTION
+"2-channel relay module, optocoupled",Reverses the actuator to open or close,2.5,11.32,https://www.lazada.com.my/catalog/?q=2+channel+relay+module+5v+optocoupler,Malaysia-shipped listings
+LM2596 12 V to 5 V buck converter,Powers the ESP32 from the 12 V battery,3.6,5.6,https://www.lazada.com.my/catalog/?q=lm2596+buck+converter,Malaysia-shipped listings
+ESP32 screw-terminal expansion board,Replaces the breadboard; screw terminals,7.43,16.42,https://www.lazada.com.my/catalog/?q=esp32+devkit+v1,Negeri Sembilan listing RM15.50; China listings RM7.43-16.42
+"IP65 ABS enclosure, about 150-200 mm",Weatherproof housing for the electronics,15.82,24.29,https://www.lazada.com.my/catalog/?q=ip65+waterproof+enclosure+box+200x150,Selangor listings
+20 W solar panel with PWM charge controller (kit),Charges the battery,97.26,124.03,https://www.lazada.com.my/catalog/?q=solar+panel+20w+12v,Selangor kit RM97.26; China kits to RM124.03
+12 V 7 Ah sealed lead-acid battery,Night-time and cloudy-day power,32.0,45.9,https://www.lazada.com.my/catalog/?q=12v+7ah+sealed+lead+acid+battery,Malaysia-shipped listings
+"AWD tube, 4-inch uPVC, 60 cm",Perforated tube for the level sensor,9.0,34.2,https://www.lazada.com.my/catalog/?q=pvc+pipe+4+inch+110mm,Two feet of pipe (ASSUMPTION): longer than the 30 cm IRRI tube so the level can be followed below -15 cm during land soaking
+SIMCom A7670 4G LTE Cat-1 module,Own 4G link (single-farm kit only),79.98,106.44,https://www.lazada.com.my/catalog/?q=a7670+4g+lte+module,China-shipped listings
+"Dragino DLOS8 outdoor LoRaWAN gateway, AS923","Cooperative gateway, 4G/Ethernet backhaul",1750.0,2199.0,https://myduino.com/product/drg-027/ ; https://myduino.com/product/drg-017/,"Myduino: DLOS8 RM1,750 (price to be confirmed with supplier); DLOS8-EC25 (4G) RM2,199"
+"Submersible pressure level transmitter, 4-20 mA / RS485",Fallback level sensor if the ultrasonic fails in the tube,100.53,196.43,https://www.lazada.com.my/catalog/?q=submersible+water+level+sensor+0-1m+pressure+transmitter,Selangor RM100.53; China RM196.43
+Float level switch,Simplest fallback: one trigger level only,10.99,15.71,https://www.lazada.com.my/catalog/?q=submersible+water+level+sensor+0-1m+pressure+transmitter,Selangor listings
+"Weir plate, 3 mm aluminium or mild steel (pilot plots)",Measures water delivered at the inlet,15.0,22.0,https://www.lazada.com.my/catalog/?q=aluminium+plate+3mm+300x300,Same plate as the gate; notch cut by hand
+"Rejected: 12 V motorised ball valve, 2-inch",Too small: 2.1 L/s at 15 cm head (inlet_sizing.csv),104.04,143.82,https://www.lazada.com.my/catalog/?q=12v+motorized+ball+valve+2+inch,No 4-inch 12 V motorised valve was found on 28 Nov 2026
